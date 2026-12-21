@@ -8,6 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+.venv-3.10
 
 .env
 token_huggingface
