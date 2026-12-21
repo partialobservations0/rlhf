@@ -1,0 +1,20 @@
+[project]
+name = "rlhf-prototype"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "y", email = "partialobservations@gmail.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "ruff>=0.17.8",
+    "torch>=2.8.0",
+]
+
+[project.scripts]
+rlhf-prototype = "rlhf_prototype:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
