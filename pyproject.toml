@@ -8,6 +8,9 @@ authors = [
 ]
 requires-python = ">=3.9"
 dependencies = [
+    "gym>=0.26.2",
+    "gymnasium>=1.1.1",
+    "matplotlib>=3.9.4",
     "pydantic>=2.13.5",
     "ruff>=0.17.8",
     "scikit-learn>=1.6.1",
